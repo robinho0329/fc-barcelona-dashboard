@@ -4,11 +4,11 @@
   "goals": [
     {
       "Player": "Raphinha",
-      "value": 15
+      "value": 18
     },
     {
       "Player": "Lamine Yamal",
-      "value": 10
+      "value": 11
     },
     {
       "Player": "Fermín López",
@@ -26,22 +26,22 @@
   "assists": [
     {
       "Player": "Lamine Yamal",
-      "value": 9
+      "value": 11
+    },
+    {
+      "Player": "Anthony Gordon",
+      "value": 5
     },
     {
       "Player": "Fermín López",
       "value": 5
     },
     {
-      "Player": "Anthony Gordon",
+      "Player": "Pedri",
       "value": 4
     },
     {
       "Player": "Dani Olmo",
-      "value": 3
-    },
-    {
-      "Player": "Pedri",
       "value": 3
     }
   ]
