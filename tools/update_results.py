@@ -1,10 +1,17 @@
-"""Download and validate the current La Liga results CSV atomically."""
+"""Download and validate the current La Liga results CSV atomically.
+
+경기 결과는 football-data.co.uk(원본 소스, 113열 CSV)에서 먼저 받고, 그 사이트가
+503을 돌려주면 OpenFootball의 공개 2026/27 일정·결과 파일로 대체한다.
+OpenFootball 파일은 결과가 늦게 채워지므로(2026-09-20 이후 미기록) 보조로만
+쓴다. 어느 출처든 기존 CSV에 있던 완료 경기가 빠지면 그 출처는 버린다.
+"""
 from __future__ import annotations
 
 import argparse
 import csv
 import io
 import re
+import sys
 import time
 import urllib.request
 from datetime import datetime
@@ -13,6 +20,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_TARGET = ROOT / "data" / "raw" / "SP1_2627.csv"
 DEFAULT_URL = "https://raw.githubusercontent.com/openfootball/espana/master/2026-27/1-liga.txt"
+# (이름, 주소, 병합 방식) — 앞에서부터 시도해 검증을 통과한 첫 출처를 쓴다.
+# football-data.co.uk는 www 주소가 302로 넘기므로 리다이렉트를 따라간다(urlopen 기본).
+SOURCES = (
+    ("football-data", "https://football-data.co.uk/mmz4281/2627/SP1.csv", "raw"),
+    ("openfootball", DEFAULT_URL, "merge"),
+)
 KEY = ("Date", "HomeTeam", "AwayTeam")
 REQUIRED = (*KEY, "Div", "FTHG", "FTAG", "FTR")
 TEAM_NAMES = {
@@ -110,27 +123,48 @@ def download(url: str, attempts: int = 5) -> bytes:
         except Exception as exc:  # network errors must fail the workflow, not corrupt data
             error = exc
             if attempt + 1 < attempts:
-                time.sleep(min(15 * (2 ** attempt), 60))
-    raise RuntimeError(f"결과 다운로드 {attempts}회 실패: {error}") from error
+                time.sleep(min(5 * (2 ** attempt), 30))
+    raise RuntimeError(f"결과 다운로드 {attempts}회 실패({url}): {error}") from error
+
+
+def build_candidate(old: bytes, url: str, mode: str) -> bytes:
+    """받은 원본을 우리 CSV 형식으로 만든다(검증은 호출부에서)."""
+    source = download(url)
+    return merge_openfootball(old, source) if mode == "merge" else source
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--url", default=DEFAULT_URL)
+    parser.add_argument("--url", default=None, help="이 주소만 시도(수동 복구용)")
     parser.add_argument("--target", type=Path, default=DEFAULT_TARGET)
     args = parser.parse_args()
 
     old = args.target.read_bytes()
-    source = download(args.url)
-    new = merge_openfootball(old, source) if args.url.endswith(".txt") else source
-    old_count, new_count = validate_update(old, new)
-    if new == old:
-        print(f"변경 없음: {old_count}경기")
+    if args.url:
+        sources = (("manual", args.url,
+                    "merge" if args.url.endswith(".txt") else "raw"),)
+    else:
+        sources = SOURCES
+
+    failures = []
+    for name, url, mode in sources:
+        try:
+            new = build_candidate(old, url, mode)
+            old_count, new_count = validate_update(old, new)
+        except Exception as exc:  # noqa: BLE001 — 다음 출처로 넘어간다
+            print(f"경고: {name} 결과를 쓰지 못함 — {exc}", file=sys.stderr)
+            failures.append(f"{name}: {exc}")
+            continue
+        if new == old:
+            print(f"변경 없음: {old_count}경기 (출처 {name})")
+            return
+        temp = args.target.with_suffix(".csv.tmp")
+        temp.write_bytes(new)
+        temp.replace(args.target)
+        print(f"결과 갱신({name}): {old_count} → {new_count}경기")
         return
-    temp = args.target.with_suffix(".csv.tmp")
-    temp.write_bytes(new)
-    temp.replace(args.target)
-    print(f"결과 갱신: {old_count} → {new_count}경기")
+
+    raise RuntimeError("결과 출처가 모두 실패했습니다 — " + " | ".join(failures))
 
 
 if __name__ == "__main__":

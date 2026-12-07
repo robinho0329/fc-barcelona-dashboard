@@ -11,8 +11,12 @@
   Cloud advanced/network/coverage/passes 변경 화면 확인 완료.
 - 최신 마감 항목은 docs/RELEASE_CHECKLIST.md. 사진은 사용자 요청으로 유지하며 사용 근거는 사용자가 확인한다.
 - 시대 라벨 수정: 2012/13~2013/14 티토·마르티노, 2014/15~2016/17 MSN으로 분리.
-- 매일 KST 09:00 자동 갱신을 구성했다. 503인 football-data 대신 OpenFootball 결과를
-  기존 스키마로 합쳐 바르사 4경기(Valencia 원정 5-0 포함)로 갱신했다. 홈 득점·도움은 FotMob으로 갱신한다.
+- 매일 KST 09:00 자동 갱신을 구성했다. OpenFootball은 2026-09-20 이후 결과가 비어 있어
+  football-data.co.uk를 다시 1순위 결과 출처로 두고, 503이면 OpenFootball로 넘어간다.
+  홈 득점·도움은 FotMob으로 갱신한다.
+- 2026-12-07 FotMob 팀 API가 401을 돌려주면서 12-01부터 일일 갱신이 8회 연속 실패했다.
+  팀 페이지의 `__NEXT_DATA__`에서 통계 표 주소를 읽는 경로로 바꿨고, 득점·도움 단계가
+  실패해도 경기 결과는 커밋되도록 워크플로 단계를 분리했다(continue-on-error).
 - 자동 작업 수동 실행 `34423215583`이 성공했고, Streamlit Cloud 홈에서도 최신 경기와
   득점·도움 리더 반영을 확인했다.
 - 2026/27 Transfermarkt 스쿼드를 다시 수집해 현재 명단 27명의 사진·썸네일을 모두
