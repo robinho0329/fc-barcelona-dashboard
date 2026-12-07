@@ -1,148 +1,158 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-11-30T06:21:44.970826+00:00",
+  "updated_at": "2026-12-07T08:28:08.509128+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
       "Player": "Raphinha",
-      "goals": 18.0,
-      "minutes": 993,
-      "matches": 13,
+      "goals": 21.0,
+      "minutes": 1117,
+      "matches": 15,
       "goal_assist": 3.0,
-      "rating": 8.41,
-      "mins_played": 993.0,
-      "expected_goals": 13.0,
-      "accurate_pass": 25.4
+      "rating": 8.43,
+      "mins_played": 1117.0,
+      "expected_goals": 15.4,
+      "accurate_pass": 25.1
     },
     {
       "Player": "Lamine Yamal",
-      "goals": 11.0,
-      "minutes": 1175,
-      "matches": 14,
+      "goals": 12.0,
+      "minutes": 1237,
+      "matches": 15,
       "goal_assist": 11.0,
-      "rating": 8.64,
-      "mins_played": 1175.0,
-      "expected_goals": 9.6,
-      "accurate_pass": 40.7
+      "rating": 8.62,
+      "mins_played": 1237.0,
+      "expected_goals": 9.8,
+      "accurate_pass": 39.7
     },
     {
       "Player": "Fermín López",
       "goals": 8.0,
-      "minutes": 844,
-      "matches": 12,
+      "minutes": 934,
+      "matches": 13,
+      "goal_assist": 6.0,
+      "rating": 7.67,
+      "mins_played": 934.0,
+      "expected_goals": 4.6,
+      "accurate_pass": 41.4
+    },
+    {
+      "Player": "Anthony Gordon",
+      "goals": 3.0,
+      "minutes": 947,
+      "matches": 15,
       "goal_assist": 5.0,
-      "rating": 7.62,
-      "mins_played": 844.0,
-      "expected_goals": 4.4,
-      "accurate_pass": 40.8
+      "rating": 7.45,
+      "mins_played": 947.0,
+      "expected_goals": 4.2,
+      "accurate_pass": 31.3
     },
     {
       "Player": "Gabriel Jesus",
       "goals": 3.0,
-      "minutes": 227,
-      "matches": 7,
+      "minutes": 287,
+      "matches": 9,
       "goal_assist": 1.0,
-      "mins_played": 227.0,
-      "expected_goals": 1.8,
-      "accurate_pass": 28.9
-    },
-    {
-      "Player": "Anthony Gordon",
-      "goals": 2.0,
-      "minutes": 789,
-      "matches": 13,
-      "goal_assist": 5.0,
-      "rating": 7.4,
-      "mins_played": 789.0,
-      "expected_goals": 3.5,
-      "accurate_pass": 31.4
+      "mins_played": 287.0,
+      "expected_goals": 1.9,
+      "accurate_pass": 24.8
     },
     {
       "Player": "Dani Olmo",
       "goals": 2.0,
-      "minutes": 427,
-      "matches": 11,
-      "goal_assist": 3.0,
-      "rating": 7.21,
-      "mins_played": 427.0,
-      "expected_goals": 1.5,
-      "accurate_pass": 58.4
+      "minutes": 525,
+      "matches": 13,
+      "goal_assist": 4.0,
+      "rating": 7.22,
+      "mins_played": 525.0,
+      "expected_goals": 1.8,
+      "accurate_pass": 54.5
     },
     {
       "Player": "Karim Adeyemi",
       "goals": 2.0,
-      "minutes": 496,
-      "matches": 14,
-      "goal_assist": 2.0,
-      "rating": 7.11,
-      "mins_played": 496.0,
-      "expected_goals": 4.6,
-      "accurate_pass": 30.5
+      "minutes": 614,
+      "matches": 16,
+      "goal_assist": 3.0,
+      "rating": 7.18,
+      "mins_played": 614.0,
+      "expected_goals": 6.4,
+      "accurate_pass": 31.5
     },
     {
       "Player": "Eric García",
       "goals": 1.0,
-      "minutes": 769,
-      "matches": 11,
-      "rating": 7.32,
-      "mins_played": 769.0,
-      "expected_goals": 1.9,
-      "accurate_pass": 75.4
+      "minutes": 939,
+      "matches": 13,
+      "rating": 7.34,
+      "mins_played": 939.0,
+      "expected_goals": 2.0,
+      "accurate_pass": 76.4
+    },
+    {
+      "Player": "Gavi",
+      "goals": 1.0,
+      "minutes": 261,
+      "matches": 9,
+      "rating": 6.78,
+      "mins_played": 261.0,
+      "expected_goals": 0.3,
+      "accurate_pass": 72.1
     },
     {
       "Player": "Gerard Martín",
       "goals": 1.0,
-      "minutes": 939,
-      "matches": 13,
-      "rating": 7.32,
-      "mins_played": 939.0,
+      "minutes": 1047,
+      "matches": 15,
+      "rating": 7.27,
+      "mins_played": 1047.0,
       "expected_goals": 0.4,
-      "accurate_pass": 73.1
+      "accurate_pass": 70.8
     },
     {
       "Player": "João Cancelo",
       "goals": 1.0,
-      "minutes": 565,
-      "matches": 11,
-      "goal_assist": 1.0,
-      "rating": 7.01,
-      "mins_played": 565.0,
-      "expected_goals": 0.2,
-      "accurate_pass": 53.8
+      "minutes": 659,
+      "matches": 13,
+      "goal_assist": 2.0,
+      "rating": 7.05,
+      "mins_played": 659.0,
+      "expected_goals": 0.3,
+      "accurate_pass": 55.0
     },
     {
       "Player": "Jules Koundé",
       "goals": 1.0,
-      "minutes": 382,
-      "matches": 8,
+      "minutes": 558,
+      "matches": 10,
       "goal_assist": 1.0,
-      "rating": 7.07,
-      "mins_played": 382.0,
+      "rating": 7.03,
+      "mins_played": 558.0,
       "expected_goals": 0.8,
-      "accurate_pass": 82.7
+      "accurate_pass": 79.0
     },
     {
       "Player": "Pedri",
       "goals": 1.0,
-      "minutes": 1026,
-      "matches": 14,
+      "minutes": 1150,
+      "matches": 16,
       "goal_assist": 4.0,
-      "rating": 7.75,
-      "mins_played": 1026.0,
+      "rating": 7.65,
+      "mins_played": 1150.0,
       "expected_goals": 0.7,
-      "accurate_pass": 79.6
+      "accurate_pass": 78.4
     },
     {
       "Player": "Rodri",
       "goals": 1.0,
-      "minutes": 730,
-      "matches": 11,
+      "minutes": 882,
+      "matches": 13,
       "goal_assist": 1.0,
-      "rating": 7.62,
-      "mins_played": 730.0,
-      "expected_goals": 1.0,
-      "accurate_pass": 109.0
+      "rating": 7.67,
+      "mins_played": 882.0,
+      "expected_goals": 1.1,
+      "accurate_pass": 104.4
     },
     {
       "Player": "Xavi Espart",
@@ -164,18 +174,18 @@
     {
       "Player": "Andreas Christensen",
       "goal_assist": 1.0,
-      "minutes": 457,
-      "matches": 8,
-      "rating": 6.92,
-      "mins_played": 457.0,
+      "minutes": 467,
+      "matches": 9,
+      "rating": 6.81,
+      "mins_played": 467.0,
       "expected_goals": 0.5,
-      "accurate_pass": 75.6
+      "accurate_pass": 75.0
     },
     {
       "Player": "Brian Fariñas",
-      "mins_played": 135.0,
-      "minutes": 135,
-      "matches": 2
+      "mins_played": 145.0,
+      "minutes": 145,
+      "matches": 3
     },
     {
       "Player": "Dominik Livaković",
@@ -191,14 +201,6 @@
       "expected_goals": 0.1
     },
     {
-      "Player": "Gavi",
-      "mins_played": 195.0,
-      "minutes": 195,
-      "matches": 7,
-      "expected_goals": 0.1,
-      "accurate_pass": 83.1
-    },
-    {
       "Player": "Hamza Abdelkarim",
       "mins_played": 12.0,
       "minutes": 12,
@@ -206,11 +208,11 @@
     },
     {
       "Player": "Joan García",
-      "rating": 7.09,
-      "minutes": 1125,
-      "matches": 13,
-      "mins_played": 1125.0,
-      "accurate_pass": 20.0
+      "rating": 7.15,
+      "minutes": 1305,
+      "matches": 15,
+      "mins_played": 1305.0,
+      "accurate_pass": 21.7
     },
     {
       "Player": "Marc Bernal",
@@ -225,12 +227,12 @@
     {
       "Player": "Pau Cubarsí",
       "goal_assist": 2.0,
-      "minutes": 872,
-      "matches": 10,
-      "rating": 7.32,
-      "mins_played": 872.0,
+      "minutes": 1052,
+      "matches": 12,
+      "rating": 7.34,
+      "mins_played": 1052.0,
       "expected_goals": 0.6,
-      "accurate_pass": 96.2
+      "accurate_pass": 94.0
     },
     {
       "Player": "Wojciech Szczęsny",
@@ -284,9 +286,15 @@
     },
     {
       "Player": "Eric García",
-      "Pos": "RB,CB,CDM",
+      "Pos": "CB,RB,CDM",
       "Age": 25,
       "shirt": 24
+    },
+    {
+      "Player": "Gavi",
+      "Pos": "CDM,LW",
+      "Age": 22,
+      "shirt": 6
     },
     {
       "Player": "Fermín López",
@@ -326,13 +334,13 @@
     },
     {
       "Player": "Raphinha",
-      "Pos": "LW,ST,CAM,RW,LM",
+      "Pos": "ST,LW,CAM,RW,LM",
       "Age": 29,
       "shirt": 11
     },
     {
       "Player": "Karim Adeyemi",
-      "Pos": "CAM,RW,LW,ST",
+      "Pos": "RW,LW,CAM,ST",
       "Age": 24,
       "shirt": 14
     },
@@ -344,9 +352,9 @@
     }
   ],
   "team_stats": {
-    "possession_percentage_team": 69.9,
-    "goals_team_match": 4.0,
-    "expected_goals_team": 45.8
+    "possession_percentage_team": 68.7,
+    "goals_team_match": 3.9,
+    "expected_goals_team": 52.1
   },
   "fixtures": [
     {
@@ -564,6 +572,24 @@
       "away": "Barcelona",
       "home_score": 1,
       "away_score": 5
+    },
+    {
+      "id": 5868237,
+      "date": "2026-12-02T20:30:00.000Z",
+      "competition": "LaLiga",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "home_score": 2,
+      "away_score": 1
+    },
+    {
+      "id": 5868154,
+      "date": "2026-12-05T20:00:00.000Z",
+      "competition": "LaLiga",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "home_score": 4,
+      "away_score": 1
     }
   ]
 }
