@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-12-08T09:55:26.913084+00:00",
+  "updated_at": "2026-12-09T09:49:16.012332+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
@@ -589,6 +589,15 @@
       "home": "Barcelona",
       "away": "Celta Vigo",
       "home_score": 4,
+      "away_score": 1
+    },
+    {
+      "id": 6106262,
+      "date": "2026-12-08T20:00:00.000Z",
+      "competition": "Champions League",
+      "home": "Barcelona",
+      "away": "Man City",
+      "home_score": 2,
       "away_score": 1
     }
   ]
