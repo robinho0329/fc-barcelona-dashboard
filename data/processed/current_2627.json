@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-12-09T09:49:16.012332+00:00",
+  "updated_at": "2026-12-10T13:07:49.462221+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
@@ -292,7 +292,7 @@
     },
     {
       "Player": "Gavi",
-      "Pos": "CDM,LW",
+      "Pos": "CDM,LW,CM",
       "Age": 22,
       "shirt": 6
     },
@@ -316,7 +316,7 @@
     },
     {
       "Player": "Dani Olmo",
-      "Pos": "CAM,CM,LW,ST",
+      "Pos": "CAM,CM,LW,CDM,ST",
       "Age": 28,
       "shirt": 20
     },
