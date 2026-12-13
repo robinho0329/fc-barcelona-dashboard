@@ -4,7 +4,7 @@
   "goals": [
     {
       "Player": "Raphinha",
-      "value": 21
+      "value": 22
     },
     {
       "Player": "Lamine Yamal",
@@ -12,14 +12,14 @@
     },
     {
       "Player": "Fermín López",
-      "value": 8
-    },
-    {
-      "Player": "Anthony Gordon",
-      "value": 3
+      "value": 10
     },
     {
       "Player": "Gabriel Jesus",
+      "value": 5
+    },
+    {
+      "Player": "Anthony Gordon",
       "value": 3
     }
   ],
@@ -41,7 +41,7 @@
       "value": 4
     },
     {
-      "Player": "Pedri",
+      "Player": "Karim Adeyemi",
       "value": 4
     }
   ]
