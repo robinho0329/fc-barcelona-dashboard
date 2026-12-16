@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-12-15T18:27:17.326647+00:00",
+  "updated_at": "2026-12-16T11:03:54.551803+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
@@ -610,6 +610,15 @@
       "away": "Barcelona",
       "home_score": 0,
       "away_score": 6
+    },
+    {
+      "id": 1000025101,
+      "date": "2026-12-15T20:00:00.000Z",
+      "competition": "Copa del Rey",
+      "home": "Real Zaragoza",
+      "away": "Barcelona",
+      "home_score": 0,
+      "away_score": 3
     }
   ]
 }
