@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-12-16T11:03:54.551803+00:00",
+  "updated_at": "2026-12-17T04:44:54.408923+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
@@ -282,7 +282,7 @@
     },
     {
       "Player": "Jules Koundé",
-      "Pos": "RB",
+      "Pos": "RB,CB",
       "Age": 28,
       "shirt": 23
     },
@@ -294,7 +294,7 @@
     },
     {
       "Player": "Gavi",
-      "Pos": "CDM,LW",
+      "Pos": "CDM,LW,CM",
       "Age": 22,
       "shirt": 6
     },
