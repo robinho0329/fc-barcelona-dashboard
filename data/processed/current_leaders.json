@@ -4,7 +4,7 @@
   "goals": [
     {
       "Player": "Raphinha",
-      "value": 22
+      "value": 24
     },
     {
       "Player": "Lamine Yamal",
@@ -37,11 +37,11 @@
       "value": 5
     },
     {
-      "Player": "Dani Olmo",
-      "value": 4
+      "Player": "Raphinha",
+      "value": 5
     },
     {
-      "Player": "Karim Adeyemi",
+      "Player": "Dani Olmo",
       "value": 4
     }
   ]
