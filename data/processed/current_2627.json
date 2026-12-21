@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "FotMob",
-  "updated_at": "2026-12-20T03:45:39.957099+00:00",
+  "updated_at": "2026-12-21T04:05:04.796170+00:00",
   "scope": "무료 집계 데이터: 선수·팀·경기 결과. 패스 좌표와 전체 이벤트는 포함하지 않음.",
   "players": [
     {
@@ -12,7 +12,7 @@
       "goal_assist": 5.0,
       "rating": 8.49,
       "mins_played": 1263.0,
-      "expected_goals": 17.5,
+      "expected_goals": 17.8,
       "accurate_pass": 25.8
     },
     {
@@ -32,7 +32,7 @@
       "minutes": 1074,
       "matches": 15,
       "goal_assist": 6.0,
-      "rating": 7.77,
+      "rating": 7.75,
       "mins_played": 1074.0,
       "expected_goals": 5.9,
       "accurate_pass": 45.2
@@ -53,7 +53,7 @@
       "minutes": 1094,
       "matches": 17,
       "goal_assist": 5.0,
-      "rating": 7.44,
+      "rating": 7.43,
       "mins_played": 1094.0,
       "expected_goals": 4.4,
       "accurate_pass": 31.5
@@ -66,7 +66,7 @@
       "goal_assist": 4.0,
       "rating": 7.32,
       "mins_played": 749.0,
-      "expected_goals": 8.3,
+      "expected_goals": 8.2,
       "accurate_pass": 33.4
     },
     {
@@ -86,7 +86,7 @@
       "minutes": 736,
       "matches": 15,
       "goal_assist": 3.0,
-      "rating": 7.14,
+      "rating": 7.15,
       "mins_played": 736.0,
       "expected_goals": 0.3,
       "accurate_pass": 55.1
@@ -99,7 +99,7 @@
       "rating": 7.38,
       "mins_played": 1087.0,
       "expected_goals": 2.0,
-      "accurate_pass": 79.4
+      "accurate_pass": 79.3
     },
     {
       "Player": "Gavi",
@@ -117,10 +117,10 @@
       "minutes": 1175,
       "matches": 17,
       "goal_assist": 1.0,
-      "rating": 7.21,
+      "rating": 7.22,
       "mins_played": 1175.0,
       "expected_goals": 0.4,
-      "accurate_pass": 70.3
+      "accurate_pass": 70.4
     },
     {
       "Player": "Jules Koundé",
@@ -131,7 +131,7 @@
       "rating": 7.13,
       "mins_played": 738.0,
       "expected_goals": 0.8,
-      "accurate_pass": 79.1
+      "accurate_pass": 79.3
     },
     {
       "Player": "Pedri",
@@ -318,7 +318,7 @@
     },
     {
       "Player": "Dani Olmo",
-      "Pos": "CAM,CM,CDM,LW,ST",
+      "Pos": "CAM,CM,LW,CDM,ST",
       "Age": 28,
       "shirt": 20
     },
@@ -356,7 +356,7 @@
   "team_stats": {
     "possession_percentage_team": 68.9,
     "goals_team_match": 3.9,
-    "expected_goals_team": 59.1
+    "expected_goals_team": 59.3
   },
   "fixtures": [
     {
